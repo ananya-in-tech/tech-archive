@@ -1,4 +1,7 @@
-# Contributing to Tech Archive
+<!-- markdownlint-disable MD041 -->
+<div align="center">
+  <h1>🤝 Contributing to Tech Archive</h1>
+  <p><b>A community-driven archive for learning computer science and software engineering.</b></p>
 
 Thank you for helping make Tech Archive a useful, reliable, and welcoming technical knowledge library.
 
@@ -15,7 +18,9 @@ Tech Archive welcomes contributions from students, developers, educators, and pr
 
 ## Where should content go?
 
-Place material in the closest subject directory:
+This repository is built around a dual-pillar ecosystem:
+1. **The Learning Library:** Topic-wise notes, curated resources, practice material, and learning paths across computer science and software engineering.
+2. **The Forum (GitHub Discussions):** Real-time problem breakdowns, automated LeetCode, Codeforces & AtCoder briefings, contest strategy chats, and Q&A debugging.
 
 | Contribution | Location |
 | --- | --- |
@@ -34,7 +39,34 @@ Keep a resource with its subject. If it is relevant in multiple places, link to 
 
 ## Recommended subject structure
 
-Use only the subdirectories that make sense for the subject. Prefix ordered subject and topic directories with a two-digit sequence (`01-`, `02-`, and so on), followed by lowercase kebab-case. Use the number to communicate a recommended reading order, not as a substitute for a clear README roadmap. A typical resource structure:
+Every contribution to **Tech Archive** should reflect our core values:
+
+* **Structured Learning:** Avoid unstructured file dumps at the root directory. Everything has its designated home.
+* **Intuition First:** Explain *why* a solution works before jumping into code.
+* **Code Clarity & Quality:** Code should be clean, modular, and thoroughly commented so fellow learners can follow the algorithmic logic easily.
+* **Complexity Awareness:** Always detail explicit Time Complexity and Auxiliary Space Complexity (e.g., Time: `O(N)`, Space: `O(1)`).
+* **Inclusive & Supportive Collaboration:** Encourage peers, participate in code reviews constructively, and share knowledge generously.
+
+---
+
+## 🚀 Ways You Can Contribute
+
+There are many ways to contribute to this ecosystem:
+
+| Contribution Area | Description | Where it Happens |
+| :--- | :--- | :--- |
+| **📁 Code Solutions** | Add optimal or multi-approach solutions (C++, Java, Python, Go, JS/TS, Rust). | The relevant subject under `computer-science/`, `technology-domains/`, or `projects-and-practice/` |
+| **📚 Topic Notes & Diagrams** | Improve original notes, add diagrams, or curate practice material. | The relevant subject directory |
+| **🤖 Automated Discussions** | Start problem study threads in the LeetCode, Codeforces or AtCoder Arena using automated bots. | **The Forum** (Discussions tab) |
+| **❓ Peer Debugging** | Help resolve failing test cases or edge cases in **The Doubt Box**. | **The Forum** (Discussions tab) |
+| **🛠️ Automation & Tooling** | Improve GitHub Actions workflows (`.github/workflows/`) or issue blueprints. | Repository Root |
+| **🐛 Bug Reports & Ideas** | Report broken links, incorrect complexity notes, or feature proposals. | GitHub Issues |
+
+---
+
+## 🛠️ Step-by-Step Contribution Workflow
+
+Follow these steps to submit your contributions smoothly:
 
 ```text
 subject-name/
@@ -70,17 +102,45 @@ Add entries to the relevant subject README using a consistent description:
 - **Last checked:** YYYY-MM (for resources likely to change)
 ```
 
-Do not claim that a resource is free unless you have checked its current access terms. Clearly disclose registration, subscription, or payment requirements where known.
+### 3️⃣ Follow the Repository Directory Structure
+Organize contributions by subject, not by file format. A topic can start with this small structure and grow only when its content needs it:
 
-## Writing Markdown notes
+```text
+computer-science/dsa/topics/arrays/
+├── README.md                 # Original notes and concept overview
+├── resources.md              # Curated external links, clearly labeled
+├── practice/                 # Exercises or solutions, when useful
+└── assets/                   # Diagrams and permitted supporting files
+```
+
+> [!IMPORTANT]
+> **No Root Dumps:** Keep learning content in its canonical subject directory. Keep repository-wide `branding/`, `scripts/`, and `.github/` infrastructure at the root.
+
+Learning paths should link to canonical subject pages rather than copy notes. Name subject, topic, and subtopic directories in lowercase kebab-case. Keep top-level subject names unnumbered; prefix ordered sibling subtopics with two digits (`01-`, `02-`). For ordered directories that can contain 100 or more entries, use three digits from the start (`001-`, `002-`) so the sort order remains consistent.
+
+### Resource Curation and Licensing
+
+Prefer free-first resources and identify the access level of each item as **Free**, **Freemium**, or **Paid**. GeeksforGeeks is a useful, prominent starting point for accessible DSA explanations, practice, CS interview topics, and interview preparation; its depth and freshness vary by article, and some offerings are paid. Pair it with primary or official references where available rather than treating any one publisher as authoritative.
+
+For each entry in `resources.md`, record its title, URL, topic, format, level, access level, source type (`Official`, `Course`, `Tutorial`, `Practice`, or `Community`), and last-checked date. Mark company-specific interview reports as community-reported and potentially outdated. Do not imply that any resource guarantees employment.
+
+Keep external links distinct from original notes. Place diagrams and other supporting files beside the topic they explain, under `assets/` when needed. Add PDFs only when redistribution is permitted, and document their source and license; otherwise link to the original source instead.
+
+---
+
+## 💻 Code & Documentation Standards
 
 Prefer Markdown over screenshots or scanned documents. A useful note often includes:
 
 ```markdown
 # Topic title
 
-## Overview
-What the topic is and why it matters.
+### Topic Documentation (`README.md`) Standards
+When writing or improving a conceptual guide in any subject directory:
+* Include an **Intuition & Real-world Motivation** section.
+* Provide **Visual Diagrams** (using ASCII art or Mermaid diagrams).
+* Highlight **Common Pitfalls & Edge Cases** (e.g., integer overflow, empty inputs, null pointers).
+* Include **Complexity Analysis Tables**.
 
 ## Prerequisites
 What the learner should know first.
