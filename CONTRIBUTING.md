@@ -31,9 +31,10 @@ This repository is built around a dual-pillar ecosystem:
 | AI, ML, data science, cybersecurity, blockchain, and cloud | `05-emerging-technologies/` |
 | System design, architecture, testing, and DevOps | `06-engineering-practices/` |
 | Coding and technical interview preparation | `07-interview-preparation/` |
-| Resumes, internships, job search, and open source | `08-career-resources/` |
+| Resumes, internships, and job search | `08-career-resources/` |
 | Project ideas, case studies, and practical exercises | `09-projects-and-practice/` |
-| Learning sequences and roadmaps | `10-learning-roadmaps/` |
+| Open-source contribution guides and programs | `10-open-source/` |
+| Learning sequences and roadmaps | `11-learning-roadmaps/` |
 
 Keep a resource with its subject. If it is relevant in multiple places, link to the canonical copy rather than duplicating it.
 
@@ -116,7 +117,7 @@ computer-science/dsa/topics/arrays/
 > [!IMPORTANT]
 > **No Root Dumps:** Keep learning content in its canonical subject directory. Keep repository-wide `branding/`, `scripts/`, and `.github/` infrastructure at the root.
 
-Learning paths should link to canonical subject pages rather than copy notes. Name subject, topic, and subtopic directories in lowercase kebab-case. Keep top-level subject names unnumbered; prefix ordered sibling subtopics with two digits (`01-`, `02-`). For ordered directories that can contain 100 or more entries, use three digits from the start (`001-`, `002-`) so the sort order remains consistent.
+Learning paths should link to canonical subject pages rather than copy notes. Name directories in lowercase kebab-case. Prefix ordered top-level categories and ordered sibling subtopics with two digits (`01-`, `02-`). For ordered directories that can contain 100 or more entries, use three digits from the start (`001-`, `002-`) so the sort order remains consistent.
 
 ### Resource Curation and Licensing
 

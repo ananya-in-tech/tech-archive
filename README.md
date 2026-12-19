@@ -47,9 +47,10 @@ The goal is to help learners build strong fundamentals, explore technologies, be
 | [05 · Emerging Technologies](05-emerging-technologies/README.md) | Artificial intelligence, machine learning, data science, cybersecurity, blockchain, and cloud |
 | [06 · Engineering Practices](06-engineering-practices/README.md) | System design, architecture, distributed systems, testing, DevOps, and engineering quality |
 | [07 · Interview Preparation](07-interview-preparation/README.md) | Coding interviews, technical rounds, machine coding, and interview experiences |
-| [08 · Career Resources](08-career-resources/README.md) | Resumes, internships, job search, open source, and professional communication |
+| [08 · Career Resources](08-career-resources/README.md) | Resumes, internships, job search, and professional communication |
 | [09 · Projects & Practice](09-projects-and-practice/README.md) | Project ideas, guided practice, case studies, and hands-on exercises |
-| [10 · Learning Roadmaps](10-learning-roadmaps/README.md) | Curated learning sequences for engineering domains and career goals |
+| [10 · Open Source](10-open-source/README.md) | Getting started, maintainer practices, and programs and fellowships |
+| [11 · Learning Roadmaps](11-learning-roadmaps/README.md) | Curated learning sequences for engineering domains and career goals |
 
 ## How resources are organized
 
@@ -100,7 +101,11 @@ tech-archive/
 ├── 07-interview-preparation/
 ├── 08-career-resources/
 ├── 09-projects-and-practice/
-├── 10-learning-roadmaps/
+├── 10-open-source/
+│   ├── 01-getting-started/
+│   ├── 02-maintainer-guide/
+│   └── 03-programs-and-fellowships/
+├── 11-learning-roadmaps/
 ├── branding/                    # Project identity and visual assets
 ├── scripts/                     # Repository automation
 ├── .github/                     # Workflows, templates, and policies
