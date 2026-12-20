@@ -1,0 +1,43 @@
+name: "🔗 Broken Link, Typo or Content Fix"
+description: "Report 404 links, typos, outdated program dates, or small doc errors."
+title: "[Fix]: "
+labels: ["documentation", "good first issue"]
+body:
+  - type: dropdown
+    id: fix_type
+    attributes:
+      label: "Type of issue"
+      options:
+        - "Broken / 404 link"
+        - "Typo or grammar error"
+        - "Outdated info or dates"
+        - "Formatting / rendering issue"
+        - "Incorrect explanation or complexity"
+    validations:
+      required: true
+
+  - type: input
+    id: file_path
+    attributes:
+      label: "File Path or URL"
+      description: "Which file has the problem?"
+      placeholder: "e.g., 03-computer-science/01-data-structures-and-algorithms/ROADMAP.md"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "What needs fixing?"
+      description: "Point out the broken link/text and suggest the correct version if you know it."
+      placeholder: "The topic links point to ./DSA/... instead of ./..., causing 404 errors."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: pr_intent
+    attributes:
+      label: "Contribution"
+      options:
+        - label: "I can open a PR to fix this."
+          required: false
