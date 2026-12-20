@@ -1,0 +1,52 @@
+name: "📚 Notes, Guide or Resource Contribution"
+description: "Add study notes, roadmaps, cheat sheets, or open-source guides to any topic."
+title: "[Notes]: "
+labels: ["documentation", "content"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: "Which section does this belong to?"
+      options:
+        - "01-foundations"
+        - "02-programming"
+        - "03-computer-science (DSA, OS, DBMS, CN, OOP, etc.)"
+        - "04-software-development"
+        - "05-emerging-technologies (AI/ML, Data Science, Cybersec, Blockchain, Cloud)"
+        - "06-engineering-practices (System Design, etc.)"
+        - "07-interview-preparation"
+        - "08-career-resources"
+        - "09-projects-and-practice"
+        - "10-learning-roadmaps"
+        - "open-source (or 11-open-source)"
+        - "Not sure yet"
+    validations:
+      required: true
+
+  - type: input
+    id: path
+    attributes:
+      label: "Target Folder or File Path"
+      description: "Where should these notes or resources live?"
+      placeholder: "e.g., 03-computer-science/01-data-structures-and-algorithms/13-linked-lists/README.md"
+    validations:
+      required: false
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: "What do you want to add?"
+      description: "Briefly outline the topics, resources, or key takeaways you plan to include."
+      placeholder: "Covering singly/doubly linked lists, fast & slow pointers, reversal patterns, and common edge cases."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Before submitting"
+      options:
+        - label: "I searched existing issues and folders to avoid duplicates."
+          required: true
+        - label: "I want to be assigned to work on this and open a PR."
+          required: false
