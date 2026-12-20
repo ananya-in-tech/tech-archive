@@ -1,0 +1,68 @@
+name: "🚀 Feature Request"
+description: "Propose a new feature, workflow automation enhancement, or repo improvement."
+title: "[Feature]: "
+labels: ["feature-request", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Got an idea to make Tech Archive better?
+        We'd love to hear it! Fill out this form to pitch a feature, automation, or UX upgrade.
+        *(To suggest a new study topic or folder, use **New Topic or Folder Proposal** instead.)*
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "📍 Area"
+      description: "Which part of the repo would this improve?"
+      options:
+        - "GitHub Actions / Automation"
+        - "Scripts"
+        - "Issue / PR Templates & Project Board"
+        - "Navigation / Repo UX"
+        - "Branding Assets"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "❓ Is your feature request related to a problem?"
+      description: "Describe the problem or limitation clearly and concisely."
+      placeholder: "e.g., It's difficult to see our collective study progress over time because the dashboard has to be updated manually."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "💡 Describe the Proposed Solution"
+      description: "Explain how you envision this feature or automation working."
+      placeholder: "e.g., Add a scheduled GitHub Action that runs every Sunday and compiles solved problems into a summary table."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "🔄 Alternatives Considered"
+      description: "Any alternative approaches or workarounds you've considered."
+      placeholder: "e.g., Manually maintaining a pinned discussion thread with links, though that becomes tedious."
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: "📝 Additional Context or Mockups"
+      description: "Add any extra context, designs, screenshots, or rough code ideas."
+      placeholder: "e.g., Here is a rough Markdown sketch of how the summary table could look..."
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Before Submitting"
+      options:
+        - label: "I searched existing issues and Discussions to avoid duplicates."
+          required: true
+        - label: "I'd like to help build or test this feature."
+          required: false
