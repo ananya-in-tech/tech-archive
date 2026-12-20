@@ -3,3 +3,6 @@ contact_links:
   - name: Join the Tech Archive Discord
     url: https://discord.gg/k34jbtruWB
     about: Ask doubts, discuss roadmaps, share projects, and hang out with the community.
+  - name: Ask a Question in Discussions
+    url: https://github.com/ananya-in-tech/tech-archive/discussions
+    about: Start a thread for long-form doubts, resource requests, or repo ideas.
