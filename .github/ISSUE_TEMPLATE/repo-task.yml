@@ -1,0 +1,35 @@
+name: "🛠️ General Repo Task / Maintenance"
+description: "Track maintenance chores, branding updates, script tweaks, or other non-bug tasks."
+title: "[Task]: "
+labels: ["maintenance"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area"
+      options:
+        - "Documentation / Root README"
+        - "GitHub Workflows / Automation"
+        - "Scripts"
+        - "Branding Assets"
+        - "Community / Governance"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: task_details
+    attributes:
+      label: "Task Description"
+      description: "Describe what needs to be done and any helpful context or links."
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Done When"
+      description: "Optional checklist for when this task can be closed."
+      placeholder: "- [ ] Updated file committed\n- [ ] Relative links verified"
+    validations:
+      required: false
