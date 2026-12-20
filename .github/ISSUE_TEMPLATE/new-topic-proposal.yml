@@ -1,0 +1,37 @@
+name: "🗂️ New Topic or Folder Proposal"
+description: "Suggest adding a new topic, subfolder, tech stack, or repo restructure."
+title: "[Topic]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: proposed_topic
+    attributes:
+      label: "Proposed Topic / Folder Name"
+      placeholder: "e.g., 06-engineering-practices/02-low-level-design"
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: "Why should we add this?"
+      description: "Explain how it helps learners and where it fits alongside existing folders."
+    validations:
+      required: true
+
+  - type: textarea
+    id: outline
+    attributes:
+      label: "Suggested Structure / Initial Outline"
+      description: "Optional subtopics or starter files this folder should include."
+      placeholder: "- SOLID principles\n- Design patterns\n- Practice case studies"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: willing_to_lead
+    attributes:
+      label: "Ownership"
+      options:
+        - label: "I'm interested in helping write or maintain this section."
+          required: false
