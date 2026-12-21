@@ -1,4 +1,4 @@
-name: "🗂️ New Topic or Folder Proposal"
+name: "Suggest a New Topic"
 description: "Suggest adding a new topic, subfolder, tech stack, or repo restructure."
 title: "[Topic]: "
 labels: ["enhancement"]
