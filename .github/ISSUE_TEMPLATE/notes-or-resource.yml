@@ -1,5 +1,5 @@
-name: "📚 Notes, Guide or Resource Contribution"
-description: "Add study notes, roadmaps, cheat sheets, or open-source guides to any topic."
+name: "Add Notes or Resources"
+description: "Contribute study notes, guides, cheat sheets, or roadmaps to any topic."
 title: "[Notes]: "
 labels: ["documentation", "content"]
 body:
@@ -10,25 +10,38 @@ body:
       options:
         - "01-foundations"
         - "02-programming"
-        - "03-computer-science (DSA, OS, DBMS, CN, OOP, etc.)"
+        - "03-computer-science (DSA, OS, DBMS, CN, OOP, COA, Compiler Design, TOC)"
         - "04-software-development"
-        - "05-emerging-technologies (AI/ML, Data Science, Cybersec, Blockchain, Cloud)"
+        - "05-emerging-technologies (AI, ML, Data Science, Cybersecurity, Blockchain, Cloud)"
         - "06-engineering-practices (System Design, etc.)"
         - "07-interview-preparation"
         - "08-career-resources"
         - "09-projects-and-practice"
-        - "10-learning-roadmaps"
-        - "open-source (or 11-open-source)"
+        - "10-open-source"
+        - "11-learning-roadmaps"
         - "Not sure yet"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: content_type
+    attributes:
+      label: "What are you adding?"
+      options:
+        - "Topic notes (<nn>-<topic>.md)"
+        - "Cheat sheet (cheatsheets/<nn>-<topic>.md)"
+        - "Code example (examples/<nn>-<topic>/)"
+        - "Diagram / visual asset (assets/<nn>-<topic>/)"
+        - "Resource or reference link"
     validations:
       required: true
 
   - type: input
     id: path
     attributes:
-      label: "Target Folder or File Path"
-      description: "Where should these notes or resources live?"
-      placeholder: "e.g., 03-computer-science/01-data-structures-and-algorithms/13-linked-lists/README.md"
+      label: "Target File or Folder Path"
+      description: "Follow the Option B layout: flat topic .md files, with companion files in cheatsheets/, examples/, or assets/ using the same topic slug."
+      placeholder: "e.g., 03-computer-science/01-data-structures-and-algorithms/13-linked-lists.md"
     validations:
       required: false
 
@@ -36,7 +49,7 @@ body:
     id: summary
     attributes:
       label: "What do you want to add?"
-      description: "Briefly outline the topics, resources, or key takeaways you plan to include."
+      description: "Briefly outline the concepts, takeaways, or vetted resources you plan to include."
       placeholder: "Covering singly/doubly linked lists, fast & slow pointers, reversal patterns, and common edge cases."
     validations:
       required: true
@@ -46,7 +59,9 @@ body:
     attributes:
       label: "Before submitting"
       options:
-        - label: "I searched existing issues and folders to avoid duplicates."
+        - label: "I searched existing issues and files to avoid duplicates."
+          required: true
+        - label: "I checked the formatting and reference rules in CONTRIBUTING.md."
           required: true
         - label: "I want to be assigned to work on this and open a PR."
           required: false
