@@ -17,16 +17,18 @@
     <img src="https://img.shields.io/discord/1538220808084914336?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=4B6973&labelColor=0D0D0D" alt="Discord community">
   </a>
 </div>
-
+<hr>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="branding/banner-animated-ink.svg">
     <source media="(prefers-color-scheme: light)" srcset="branding/banner-animated-paper.svg">
     <img src="branding/banner-animated-paper.svg" alt="Tech Archive — Learn, Discuss, Create." width="100%">
   </picture>
+  <hr>
   <p><strong>LEARN. DISCUSS. CREATE.</strong></p>
   <p>A community-driven library of technical knowledge, learning resources, and engineering references.</p>
 </div>
+<!-- markdownlint-enable MD033 -->
 
 ---
 
