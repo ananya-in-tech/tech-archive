@@ -28,9 +28,8 @@
   <p><strong>LEARN. DISCUSS. CREATE.</strong></p>
   <p>A community-driven library of technical knowledge, learning resources, and engineering references.</p>
 </div>
+<hr>
 <!-- markdownlint-enable MD033 -->
-
----
 
 ## About Tech Archive
 
