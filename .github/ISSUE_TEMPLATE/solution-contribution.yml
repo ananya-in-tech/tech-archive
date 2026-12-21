@@ -1,4 +1,4 @@
-name: "💻 Submit a Coding Solution"
+name: "Submit a Coding Solution"
 description: "Share an optimized DSA solution with complexity analysis, explanation, and clean commented code."
 title: "[Solution]: "
 labels: ["solution-submission", "community-contribution"]
@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         ### Thank you for contributing to the DSA Community Arena!
-        Fill out this blueprint to help others understand your approach and complexity analysis.
+        Fill out this form to help others understand your approach and complexity analysis.
         *(Just stuck on a problem? Ask in **Discord** or **GitHub Discussions** instead of opening an issue.)*
 
   - type: dropdown
