@@ -1,4 +1,4 @@
-name: "🐛 Bug Report"
+name: "Report a Bug"
 description: "Report a bug in repo code, scripts, GitHub Actions workflows, or templates."
 title: "[Bug]: "
 labels: ["bug", "triage"]
