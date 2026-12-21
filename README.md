@@ -7,7 +7,7 @@
   <a href="https://github.com/ananya-in-tech/tech-archive">
     <img src="https://img.shields.io/github/repo-size/ananya-in-tech/tech-archive?style=for-the-badge&color=4B6973&labelColor=0D0D0D" alt="Repository size">
   </a>
-  <a href="https://github.com/ananya-in-tech/tech-archive/blob/repo-revamp/CONTRIBUTING.md">
+  <a href="https://github.com/ananya-in-tech/tech-archive/blob/main/CONTRIBUTING.md">
     <img src="https://img.shields.io/badge/Contributions-Welcome-4B6973?style=for-the-badge&labelColor=0D0D0D" alt="Contributions welcome">
   </a>
   <a href="https://github.com/ananya-in-tech/tech-archive/discussions">
@@ -54,20 +54,20 @@ The goal is to help learners build strong fundamentals, explore technologies, be
 
 ## How resources are organized
 
-Every subject owns its resources. Depending on the subject, a directory may contain:
+Every subject owns its content using a **flat topic-file layout** with optional companion directories:
 
-| Directory | Purpose |
+| Path | Purpose |
 | --- | --- |
-| `notes/` | Community-written Markdown notes and permitted study documents |
-| `courses/` | Curated courses, lecture series, and tutorials |
-| `books/` | Reading lists and legally redistributable material |
-| `research-papers/` | Research papers, surveys, and publications |
-| `practice/` | Exercises, problem sets, and practical work |
-| `interview-questions/` | Subject-specific interview questions and explanations |
-| `references/` | Official documentation and trusted external links |
-| `assets/` | Supporting diagrams, images, datasets, and attachments |
+| `<nn>-<topic-slug>.md` | Complete study notes for a topic (one Markdown file directly inside the subject directory) |
+| `cheatsheets/` | One-page quick-revision sheets (`cheatsheets/<nn>-<topic-slug>.md`) |
+| `examples/` | Standalone runnable code demos (`examples/<nn>-<topic-slug>/`) |
+| `solutions/` | Platform-wise coding problem submissions (for example, `solutions/leetcode/`, `solutions/codeforces/`, `solutions/atcoder/`) |
+| `assets/` | Supporting diagrams, SVGs, images, datasets, and attachments (`assets/<nn>-<topic-slug>/`) |
+| `ROADMAP.md` | Recommended learning order and shared cross-topic references |
 
-These are conventions, not mandatory empty folders. Create only the directories that have useful content. Keep supporting assets close to the notes or subject that uses them.
+When a subject also collects broader external curation, optional folders such as `courses/`, `books/`, `research-papers/`, `practice/`, `interview-questions/`, and `references/` may be added.
+
+All companion paths reuse the exact `<nn>-<topic-slug>` name of their topic note. Create files and folders only when real content is ready—do not add empty placeholder directories or commit heavy binaries directly into topic folders.
 
 ## Repository map
 
@@ -77,10 +77,16 @@ tech-archive/
 ├── 02-programming/
 ├── 03-computer-science/
 │   ├── 01-data-structures-and-algorithms/
-│   │   ├── 01-introduction/
-│   │   ├── 02-time-and-space-complexity/
-│   │   ├── 03-mathematics-for-dsa/
-│   │   └── ... (36 ordered topics)
+│   │   ├── assets/              # Optional — diagrams by topic slug
+│   │   ├── cheatsheets/         # Optional — one-page revision sheets
+│   │   ├── examples/            # Optional — standalone code demos
+│   │   ├── solutions/           # Optional — platform-wise OJ solutions
+│   │   ├── 01-introduction.md
+│   │   ├── 02-time-and-space-complexity.md
+│   │   ├── 03-mathematics-for-dsa.md
+│   │   ├── ... (ordered topic .md files)
+│   │   ├── README.md
+│   │   └── ROADMAP.md
 │   ├── 02-operating-systems/
 │   ├── 03-computer-networks/
 │   ├── 04-database-management-systems/
@@ -144,9 +150,13 @@ You can also join the [Tech Archive Discord community](https://discord.gg/k34jbt
 
 ## Contributing
 
-Contributions are welcome, whether you are adding a high-quality course, writing a Markdown note, sharing a useful diagram, improving a roadmap, or correcting an outdated link.
+Contributions are welcome, whether you are adding a structured `<nn>-<topic-slug>.md` note, creating a cheat sheet or diagram, submitting a coding solution, curating a high-signal resource, improving a roadmap, or fixing a broken link.
 
-Please read the [Contributing Guide](CONTRIBUTING.md) before opening a pull request. Prefer authoritative resources, describe why a resource is useful, credit original authors, and respect copyright and redistribution permissions.
+- Read the [Contributing Guide](CONTRIBUTING.md) before opening a pull request.
+- Submit tasks, notes, solutions, or fixes through the [Issue Chooser](https://github.com/ananya-in-tech/tech-archive/issues/new/choose).
+- Track open work and beginner tasks on the [Contribution Board](https://github.com/users/ananya-in-tech/projects/4/views/1).
+
+Prefer authoritative resources, describe why a resource is useful, credit original authors, and respect copyright and redistribution permissions.
 
 ## Project policies
 
@@ -156,6 +166,7 @@ Please read the [Contributing Guide](CONTRIBUTING.md) before opening a pull requ
 
 ---
 
+<!-- markdownlint-disable MD033 -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="branding/icon-paper-512.png">
