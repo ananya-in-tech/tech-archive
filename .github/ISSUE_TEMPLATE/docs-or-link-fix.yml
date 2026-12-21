@@ -1,4 +1,4 @@
-name: "🔗 Broken Link, Typo or Content Fix"
+name: "Fix a broken Link, Typo or Content"
 description: "Report 404 links, typos, outdated program dates, or small doc errors."
 title: "[Fix]: "
 labels: ["documentation", "good first issue"]
