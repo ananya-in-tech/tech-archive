@@ -67,17 +67,17 @@ Consider searching for one record among **1,000,000** items:
 
 | Approach | Worst-Case Steps (approx.) | Requirement | Typical Growth |
 | --- | --- | --- | --- |
-| Nested comparison scan | ~1,000,000,000,000 | None | Quadratic `O(n^2)` |
-| Single linear scan | 1,000,000 | None | Linear `O(n)` |
-| Binary search | 20 | Data must be sorted | Logarithmic `O(log n)` |
-| Hash table lookup | ~1 (average) | Extra memory for hash table | Constant `O(1)` avg |
+| Nested comparison scan | ~1,000,000,000,000 | None | Quadratic $O(n^2)$ |
+| Single linear scan | 1,000,000 | None | Linear $O(n)$ |
+| Binary search | 20 | Data must be sorted | Logarithmic $O(\log n)$ |
+| Hash table lookup | ~1 (average) | Extra memory for hash table | Constant $O(1)$ avg |
 
-**Quick rule of thumb for runtime limits:** Modern judging environments and single-core loops roughly execute around `10^7` to `10^8` simple operations per second in compiled languages like C++ (and noticeably fewer in interpreted languages like Python). That translates into practical design targets:
+**Quick rule of thumb for runtime limits:** Modern judging environments and single-core loops roughly execute around $10^7$ to $10^8$ simple operations per second in compiled languages like C++ (and noticeably fewer in interpreted languages like Python). That translates into practical design targets:
 
-- `n <= 20`: Exponential approaches (`O(2^n)` or `O(n!)`) can still pass.
-- `n` from `1,000` to `5,000`: Quadratic approaches (`O(n^2)`) are typically safe.
-- `n` from `10^5` to `10^6`: Aim for `O(n log n)` or `O(n)`.
-- `n >= 10^9`: You usually need `O(log n)` or `O(1)` (math or binary search).
+- $n \le 20$: Exponential approaches ($O(2^n)$ or $O(n!)$) can still pass.
+- $n$ from $1{,}000$ to $5{,}000$: Quadratic approaches ($O(n^2)$) are typically safe.
+- $n$ from $10^5$ to $10^6$: Aim for $O(n \log n)$ or $O(n)$.
+- $n \ge 10^9$: You usually need $O(\log n)$ or $O(1)$ (math or binary search).
 
 In day-to-day engineering, DSA helps you catch bottlenecks early (for example, turning an accidental nested loop over API records into a single-pass map lookup), understand how databases, caches, routers, and compilers work internally, and weigh time against memory under real constraints.
 
@@ -103,14 +103,14 @@ DSA concepts are language-independent. Pick **one** language you can write comfo
 
 These terms appear throughout every topic that follows:
 
-- **Input size (`n`):** The scale of the input (array length, string length, number of graph nodes or edges).
-- **Time complexity (preview):** How the number of operations grows as `n` grows, not exact seconds on a specific laptop, because hardware varies. Constant factors are dropped when comparing growth rates (so `2n + 5` grows linearly as `O(n)`).
+- **Input size ($n$):** The scale of the input (array length, string length, number of graph nodes or edges).
+- **Time complexity (preview):** How the number of operations grows as $n$ grows, not exact seconds on a specific laptop, because hardware varies. Constant factors are dropped when comparing growth rates (so $2n + 5$ grows linearly as $O(n)$).
 - **Auxiliary space:** Extra memory an algorithm allocates while running, excluding the space occupied by the input itself. Remember that recursive function calls consume call-stack memory.
-- **In-place algorithm:** Modifies the input directly using only `O(1)` (or minimal) extra space, rather than building a separate copy.
+- **In-place algorithm:** Modifies the input directly using only $O(1)$ (or minimal) extra space, rather than building a separate copy.
 - **Constraints and integer overflow:** Upper and lower bounds on values tell you both the required speed and the required integer width:
-  - Signed **32-bit integer** holds up to `2,147,483,647` (about `2.1 × 10^9`). Adding or multiplying values near this limit overflows unless promoted.
-  - Signed **64-bit integer** holds up to `9,223,372,036,854,775,807` (about `9.2 × 10^18`).
-- **Worst-case vs. average-case:** Worst-case describes the slowest valid input (the standard guarantee in DSA); average-case describes typical behavior across inputs (such as `O(1)` hash table lookups, which degrade under heavy collisions).
+  - Signed **32-bit integer** holds up to $2{,}147{,}483{,}647$ (about $2.1 \times 10^9$). Adding or multiplying values near this limit overflows unless promoted.
+  - Signed **64-bit integer** holds up to $9{,}223{,}372{,}036{,}854{,}775{,}807$ (about $9.2 \times 10^{18}$).
+- **Worst-case vs. average-case:** Worst-case describes the slowest valid input (the standard guarantee in DSA); average-case describes typical behavior across inputs (such as $O(1)$ hash table lookups, which degrade under heavy collisions).
 - **Edge cases:** Boundary inputs that break careless code, such as empty input, a single element, all duplicates, already sorted or reverse-sorted input, negative values, or maximum and minimum integer limits.
 
 ---
@@ -122,7 +122,7 @@ This section grows progressively through ordered learning phases:
 | Phase | Topics Covered | Core Outcome |
 | --- | --- | --- |
 | **Foundations** | Introduction, time & space complexity, mathematics for DSA, arrays, strings, searching, sorting | Read constraints confidently, analyze runtime/memory, and handle basic sequential data |
-| **Patterns & Linear Structures** | Bit manipulation, hashing, prefix sum, two pointers, sliding window, linked lists, stacks, queues | Turn brute-force `O(n^2)` scans into `O(n)` passes and model LIFO/FIFO/pointer workflows |
+| **Patterns & Linear Structures** | Bit manipulation, hashing, prefix sum, two pointers, sliding window, linked lists, stacks, queues | Turn brute-force $O(n^2)$ scans into $O(n)$ passes and model LIFO/FIFO/pointer workflows |
 | **Recursion, Trees & Graphs** | Recursion, backtracking, binary search, divide & conquer, trees, BSTs, heaps/priority queues, tries, segment trees, Fenwick trees, disjoint set union, graphs | Reason over branching search spaces, hierarchical structures, range queries, and connected networks |
 | **Paradigms, Advanced & Prep** | Greedy algorithms, dynamic programming, string algorithms, number theory, computational geometry, advanced data structures, advanced algorithms, interview patterns, practice sheets | Tackle optimization problems, specialized structures, and structured interview revision |
 
@@ -151,12 +151,14 @@ Everything needed to start is already covered above. Below are the core principl
 - **Checking exact container guarantees** (*cppreference* for C++ and *Python Official Documentation*; free): Never assume operation cost across languages (for example, slicing, string concatenation in a loop, or hash-map worst-case behavior); verify the language standard library contract directly when performance matters.
 
 **Source Attribution (Optional Verification Links):**
-- CP-Algorithms: `https://cp-algorithms.com/`
-- VisuAlgo: `https://visualgo.net/`
-- CSES & *Competitive Programmer's Handbook*: `https://cses.fi/`
-- cppreference: `https://en.cppreference.com/`
-- Python Documentation: `https://docs.python.org/3/`
+- CP-Algorithms: https://cp-algorithms.com/
+- VisuAlgo: https://visualgo.net/
+- CSES & *Competitive Programmer's Handbook*: https://cses.fi/
+- cppreference: https://en.cppreference.com/
+- Python Documentation: https://docs.python.org/3/
 
 ---
 
-Found a typo, unclear explanation, or missing edge case? Open an issue using an [Issue Template](https://github.com/ananya-in-tech/tech-archive/issues/new/choose), review [.github/CONTRIBUTING.md](../../.github/CONTRIBUTING.md), or discuss questions in [GitHub Discussions](https://github.com/ananya-in-tech/tech-archive/discussions) or on the [Tech Archive Discord](https://discord.gg/k34jbtruWB).
+| Previous | Next |
+| :--- | ---: |
+| [← Back to DSA Home](./README.md) | [How to Approach & Solve Problems →](./01-how-to-solve-problems.md) |
