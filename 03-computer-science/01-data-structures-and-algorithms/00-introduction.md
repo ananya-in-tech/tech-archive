@@ -117,13 +117,14 @@ These notes are written independently, drawing on standard principles from well-
 - **Official language contracts** (*cppreference* and *Python Official Documentation*; free): Always check the official docs rather than guessing how a built-in container behaves.
 
 **Optional links:**
-- Jeff Erickson's *Algorithms*: https://jeffe.cs.illinois.edu/teaching/algorithms/
-- CSES & *Competitive Programmer's Handbook*: https://cses.fi/
-- CP-Algorithms: https://cp-algorithms.com/
-- VisuAlgo: https://visualgo.net/
-- Google Tech Dev Guide: https://techdevguide.withgoogle.com/
-- cppreference: https://en.cppreference.com/
-- Python Documentation: https://docs.python.org/3/
+
+- Jeff Erickson's *Algorithms*: [https://jeffe.cs.illinois.edu/teaching/algorithms/](https://jeffe.cs.illinois.edu/teaching/algorithms/)
+- CSES & *Competitive Programmer's Handbook*: [https://cses.fi/](https://cses.fi/)
+- CP-Algorithms: [https://cp-algorithms.com/](https://cp-algorithms.com/)
+- VisuAlgo: [https://visualgo.net/](https://visualgo.net/)
+- Google Tech Dev Guide: [https://techdevguide.withgoogle.com/](https://techdevguide.withgoogle.com/)
+- cppreference: [https://en.cppreference.com/](https://en.cppreference.com/)
+- Python Documentation: [https://docs.python.org/3/](https://docs.python.org/3/)
 
 ---
 
