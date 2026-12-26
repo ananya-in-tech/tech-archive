@@ -194,11 +194,12 @@ Everything needed for this topic is covered above. These foundational principles
 - **Think out loud and verify** (*Google Tech Dev Guide*; free): Clarify ambiguity early, talk through trade-offs before coding, and trace your final code carefully instead of stopping the moment you finish typing.
 
 **Optional links:**
-- Jeff Erickson's *Algorithms*: https://jeffe.cs.illinois.edu/teaching/algorithms/
-- CSES & *Competitive Programmer's Handbook*: https://cses.fi/
-- Google Tech Dev Guide: https://techdevguide.withgoogle.com/
-- CP-Algorithms: https://cp-algorithms.com/
-- VisuAlgo: https://visualgo.net/
+
+- Jeff Erickson's *Algorithms*: [https://jeffe.cs.illinois.edu/teaching/algorithms/](https://jeffe.cs.illinois.edu/teaching/algorithms/)
+- CSES & *Competitive Programmer's Handbook*: [https://cses.fi/](https://cses.fi/)
+- Google Tech Dev Guide: [https://techdevguide.withgoogle.com/](https://techdevguide.withgoogle.com/)
+- CP-Algorithms: [https://cp-algorithms.com/](https://cp-algorithms.com/)
+- VisuAlgo: [https://visualgo.net/](https://visualgo.net/)
 
 ---
 
